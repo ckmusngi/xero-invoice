@@ -61,7 +61,7 @@ XERO_TENANT_ID=
 XERO_WEBHOOK_KEY=
 ```
 
-`XERO_ACCESS_TOKEN` and `XERO_REFRESH_TOKEN` are written automatically to `backend/tokens.json` after the OAuth flow completes — do not commit that file.
+`XERO_ACCESS_TOKEN` and `XERO_REFRESH_TOKEN` are written automatically to `backend/tokens.json` after the OAuth flow completes.
 
 ### 2. Database
 
